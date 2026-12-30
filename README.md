@@ -1,4 +1,4 @@
-# OpenStep-AAT 📡
+# OpenStep-AAT
 
 ![Status](https://img.shields.io/badge/Hardware-Ready-brightgreen)
 ![Status](https://img.shields.io/badge/Firmware-WIP-orange)
